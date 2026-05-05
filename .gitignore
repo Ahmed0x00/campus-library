@@ -1,0 +1,21 @@
+# Bytecode / compiled
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+abis/*.json
+
+# Environment
+.env
+.venv
+venv/
+env/
+
+# Logs
+*.log
+exports/reports/e2e_test_log.txt
+
+# OS-specific
+.DS_Store
+Thumbs.db

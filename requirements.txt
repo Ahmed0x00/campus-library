@@ -1,0 +1,4 @@
+web3==7.16.0
+python-dotenv==1.2.2
+pytest==9.0.3
+py-solc-x==2.0.5
